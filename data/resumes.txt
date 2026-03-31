@@ -1,0 +1,3 @@
+Python developer with experience in machine learning and data analysis
+Software engineer skilled in Java, Spring Boot, and REST APIs
+Data scientist with strong background in Python, NLP, and deep learning
